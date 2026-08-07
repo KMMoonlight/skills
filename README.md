@@ -16,6 +16,12 @@ Install only `pick-design`:
 npx skills add KMMoonlight/skills --skill pick-design
 ```
 
+Install only `apply-design`:
+
+```bash
+npx skills add KMMoonlight/skills --skill apply-design
+```
+
 List the skills before installing:
 
 ```bash
@@ -37,8 +43,19 @@ Example prompt:
 Use $pick-design to analyze https://example.com and create Design.md and Design.preview.html.
 ```
 
+### `apply-design`
+
+Transfers an extracted design language into a target product through a target-specific mechanism map, implementation, and rendered conformance checks. It prevents token-only restyling and treats the Preview as a visual reference rather than a page template.
+
+Example prompt:
+
+```text
+Use $apply-design with DESIGN.md and DESIGN.preview.html to redesign this product and verify the primary states at desktop and phone widths.
+```
+
 ## Requirements
 
 - Node.js with `npx`
 - Python 3 for `pick-design` validation and Preview generation
-- A browser-capable agent for inspecting rendered websites
+- Python 3 for `apply-design` contract validation
+- A browser-capable agent for inspecting rendered source and target interfaces

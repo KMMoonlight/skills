@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apply Design"
+  short_description: "Transfer a Design.md into a verified product UI"
+  default_prompt: "Use $apply-design to adapt this product to the supplied Design.md, implement the mapped mechanisms, and verify the result visually."
