@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pick Design"
+  short_description: "Extract Design.md and a complete visual specimen"
+  default_prompt: "Use $pick-design to analyze this website, write Design.md for agents, and programmatically generate the complete human-and-AI Design.preview.html specimen page."
