@@ -72,6 +72,8 @@ python3 <apply-design-skill>/scripts/validate_application_contract.py <target-wo
 
 Resolve every error. Review warnings against the source Design and target inventory.
 
+When a compatible application contract already covers the current source, target scope, states, and mechanisms, validate it and use it as the working design brief. Reopen only the specific source section needed to resolve a named ambiguity or verified drift. Keep already-established source facts in the contract; skip reloading whole design artifacts, application-contract guidance, or other design-skill references before implementation.
+
 Completion criterion: the validator passes, every signature ID is assigned to at least one target region, and each primary state has a checkable mechanism composition.
 
 ## 4. Implement outside in
@@ -86,9 +88,16 @@ In build and repair modes, implement the approved contract in this order:
 6. Add target-native evidence/data/media carriers needed to express source identity; use real product content or restrained synthetic empty-state content, never copied proprietary assets.
 7. Add optional themes or enhancements only after the selected default passes conformance.
 
+Keep the implementation loop bounded:
+
+- Build a file and selector map once, then inspect relevant ranges with targeted search or ranged reads. Reopen an entire large source, component, stylesheet, or reference only when its structure is still unknown and the current change cannot be localized.
+- Apply one coherent styling layer at a time: tokens/base, structural layout, signature mechanisms and component states, then responsive overrides. Land and verify each layer before generating the next.
+- Keep each textual patch at or below 200 changed lines and 12 KB of patch text. Split the change when either bound would be exceeded; use targeted hunks instead of a whole-file stylesheet rewrite.
+- After a patch lands, inspect the diff or rendered carrier rather than rereading every input artifact. If a patch stalls before the tool call is emitted, retry as smaller localized hunks.
+
 Prefer existing project conventions and dependencies. Keep source facts traceable in `DESIGN.application.md`; keep implementation details in code. Do not encode marketing-page components into an application merely because they appear in the source inventory.
 
-Completion criterion: every contract row points to a rendered target carrier or an explicitly documented deferred item, and tests protecting existing behavior still pass.
+Completion criterion: every contract row points to a rendered target carrier or an explicitly documented deferred item, every implementation patch stayed within the bounded loop, and tests protecting existing behavior still pass.
 
 ## 5. Verify visual conformance
 
