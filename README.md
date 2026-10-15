@@ -22,6 +22,12 @@ Install only `apply-design`:
 npx skills add KMMoonlight/skills --skill apply-design
 ```
 
+Install only `natural-chinese`:
+
+```bash
+npx skills add KMMoonlight/skills --skill natural-chinese
+```
+
 List the skills before installing:
 
 ```bash
@@ -51,6 +57,16 @@ Example prompt:
 
 ```text
 Use $apply-design with DESIGN.md and DESIGN.preview.html to redesign this product and verify the primary states at desktop and phone widths.
+```
+
+### `natural-chinese`
+
+Edits Chinese prose to reduce boilerplate, repetition, and mechanical phrasing while preserving facts, conditions, and necessary detail. Improves sentence flow and paragraph structure without changing the original meaning or adding unsupported claims.
+
+Example prompt:
+
+```text
+使用 $natural-chinese 润色下面的中文说明，保留事实、条件和必要细节，理顺上下句关系，减少套话和重复。
 ```
 
 ## Requirements
